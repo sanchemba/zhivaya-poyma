@@ -25,6 +25,7 @@ jobs:
 
             # Подтягиваем изменения
             git pull origin main
+            chmod +x scripts/publish_scheduled.sh
 
             # Устанавливаем новые зависимости, если они появились
             pip install -r requirements.txt
