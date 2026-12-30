@@ -1,5 +1,5 @@
 name: Deploy Open Floodplain Project
-
+# Выполяется исключительно этот воркфлоу
 on:
   push:
     branches:

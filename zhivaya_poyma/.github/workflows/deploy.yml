@@ -1,4 +1,4 @@
-name: Deploy Open Floodplain Project
+name: Deploy Open Floodplain Project inside
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
 
     steps:
       - name: Deploy to Jino via SSH
